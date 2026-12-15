@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <title>나의 개발 블로그</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header id="header">
+    <h1>안수빈의 개발 블로그</h1>
+    <nav>
+      <a href="#header">홈</a>
+      <a href="#intro">자기소개</a>
+      <a href="#study">공부기록</a>
+      <a href="https://github.com/sup12135" target="_blank">GitHub 링크</a>
+      <a href="#ask">문의하기</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro">
+      <img src="Suu.png" alt="수빈의 증명사진" width="200">
+      <h2>자기소개</h2>
+      <p>안녕하세요! 개발자를 꿈꾸는 안수빈입니다.</p>
+    </section>
+
+    <section id="study">
+      <h2>공부 기록</h2>
+
+      <article>
+        <h3>HTML DAY 1</h3>
+        <p>오늘은 시맨틱 태그를 공부했다.</p>
+      </article>
+
+      <article>
+        <h3>CSS 예습</h3>
+        <p>Box Model과 선택자를 공부했다.</p>
+      </article>
+
+      <aside>
+        <h3>관심 기술</h3>
+        <ul>
+          <li>React</li>
+          <li>JavaScript</li>
+          <li>TypeScript</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="ask">
+      <h2>문의하기</h2>
+
+      <form>
+        <div class="form-group">
+          <label for="username">이름</label>
+          <input type="text" id="username" name="username" placeholder="이름을 입력하세요" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">이메일</label>
+          <input type="email" id="email" name="email" placeholder="이메일을 입력하세요" required>
+        </div>
+
+
+        <fieldset>
+          <legend>방문 목적</legend>
+
+          <input type="radio" id="study-purpose" name="purpose" value="study-purpose">
+          <label for="study-purpose">공부 기록 확인</label>
+
+          <input type="radio" id="project" name="purpose" value="project">
+          <label for="project">프로젝트 제안</label>
+
+          <input type="radio" id="other" name="purpose" value="other">
+          <label for="other">기타</label>
+
+        </fieldset>
+
+        <div class="form-group">
+          <label for="message">문의 내용</label>
+          <textarea id="message" name="message" placeholder="문의 내용을 작성해주세요" required></textarea>
+        </div>
+
+        <label for="consent">개인정보 수집에 동의합니다.</label>
+        <input type="checkbox" id="consent" name="consent" value="yes" required>
+
+        <button type="submit">등록하기</button>
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Copyright 2026.Subeen</p>
+  </footer>
+
+</body>
+
+</html>
